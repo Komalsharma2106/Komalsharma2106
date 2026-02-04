@@ -1,6 +1,6 @@
 Hi, I'm Komal Sharma
 
-I’m a Data & Business Analyst who turns data into practical business insights. I work with SQL, Power BI, and Excel to analyze performance, track KPIs, and support data-driven decision making.
+I’m a Data & Business Analyst who turns data into practical business insights. I work with SQL, Power BI, Excel and Tableau to analyze performance, track KPIs, and support data-driven decision making.
 
 What I Do
 

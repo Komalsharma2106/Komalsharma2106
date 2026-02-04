@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Komal Sharma
 
-<!--
-**Komalsharma2106/Komalsharma2106** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Data & Business Analyst who turns data into practical business insights. I work with SQL, Power BI, and Excel to analyze performance, track KPIs, and support data-driven decision making.
 
-Here are some ideas to get you started:
+What I Do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Build dashboards for business and operational performance
+
+Analyze data using SQL to find trends and inefficiencies
+
+Create simple data models from multiple data sources
+
+Automate reports and improve reporting processes
+
+Support stakeholders with clear, actionable insights
+
+Tools
+
+SQL | Power BI | Excel | Power Query | DAX
+
+Projects Here Focus On
+
+Business dashboards, SQL analysis, reporting automation, and real-world analytics case studies.
+
+Currently Learning
+
+Improving dashboard storytelling and advanced SQL for better performance analysis.
+
+Connect:
+LinkedIn: https://www.linkedin.com/in/komal-s-97691a24b/
